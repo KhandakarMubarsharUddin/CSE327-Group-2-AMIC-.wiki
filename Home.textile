@@ -172,7 +172,7 @@
                                         <td>6.0</td>
                                         <td>07.07.2021</td>
                                         <td>Khandakar Mubarshar Uddin & Fahad Mohammed </td>
-                                        <td>Final revision and transforming S.R.S into a html web-based</td>
+                                        <td>Final revision and transforming SRS into a html web-based</td>
                             </tr>
                 </table>
                         
@@ -736,9 +736,8 @@
                             Glossary
                         </h2>
                         <p>
-                            <b>SRS:</b> A software requirements specification (SRS) is a description of a software system to be developed. The software requirements specification lays out functional and non-functional requirements, and it may include a set of use cases that describe user interactions that the software must provide to the user for perfect interaction. <br><br>
-                            <b>ICU:</b> An intensive care unit (ICU), also known as an intensive therapy unit or intensive treatment unit (ITU) or critical care unit (CCU), is a special department of a hospital or health care facility that provides intensive treatment medicine. <br> <br>
-                            <b> NID:</b> The National Identity Card (NID) is a compulsory identity document issued to every Bangladeshi citizen upon turning 18 years of age. The NID is a government issued photo ID just like the Bangladeshi Driver’s licence, which is also a bio-metric, microchip embedded, smart identity card. The NID is required by Bangladeshi citizens for multiple essential public services, such as obtaining utility connections, as well as private services, such as opening bank accounts, in Bangladesh.
+                            <b>SRS:</b> A software requirements specification (SRS) is a detailed description of a software system to be developed with its functional and non-functional requirements. The SRS is developed based the agreement between customer and contractors. It may include the use cases of how user is going to interact with software system. The software requirement specification document consistent of all necessary requirements required for project development. To develop the software system we should have clear understanding of Software system. To achieve this we need to continuous communication with customers to gather all requirements. <br><br>
+                            
                         </p>
 						
                 </div><br><br>
