@@ -1,6 +1,6 @@
 # **Meeting Agenda**
 
-**Date/Location: 12-July-2021, Discord**
+**Date/Location: 13-July-2021, Discord**
 
 # **Information Updates/Reminders**
 
