@@ -20,6 +20,7 @@ These rules specify which types of data are allowed to be declared global and wh
 **2.	Standard headers for different modules:**
 
 The headers of distinct modules should follow a common format and information for better understanding and maintenance of the code. The header format must have the following items, which are often utilized in different companies: 
+
 •	The module's name
 
 •	Module creation date
