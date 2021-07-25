@@ -16,9 +16,10 @@ We will be following the YouTube Video below to acknowledge the working process 
 
 ### Source Code Documentation Example:
 
-**Source Code:**
+### Source Code:
 
 [[https://github.com/KhandakarMubarsharUddin/CSE327-Group-2-/blob/main/Doc%20Test%20Code.png]]
 
-**HTML Documentation:**
+### HTML Documentation:
 
+[[https://github.com/KhandakarMubarsharUddin/CSE327-Group-2-/blob/main/Web%20View.png]]
