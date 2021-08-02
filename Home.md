@@ -1,1 +1,1 @@
-# Welcome to AMIC
+# Welcome to AMIC Wiki
