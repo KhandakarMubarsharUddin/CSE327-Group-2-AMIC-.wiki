@@ -16,5 +16,13 @@ Start Time: 10.00pm End Time: 11.00pm
 
 •	Database Schema 
 
+| **Action** | **Allocated team member(s)** | **deadline** |
+| --- | --- | --- |
+| Use Case Details | KM | 03/08/21 |
+| Use Case Diagram | TR, KM, AN| 03/08/21 |
+| Database Schema | KM, RR | 03/08/21 |
+| Draft UI Design for "Login" Use Case | KM| 03/08/21 |
+| Draft UI Design for "Blood" Use Case | TR | 03/08/21 |
+| Draft UI Design for "Get Emergency Services " Use Case and “Video Conferencing” Use Case  | AN| 03/08/21|
 
 
