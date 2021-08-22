@@ -1,1 +1,3 @@
-[[https://github.com/KhandakarMubarsharUddin/CSE327-Group-2-AMIC-/blob/main/Database%20Schema%20.gif]]
+Database Schema:
+
+![](https://github.com/KhandakarMubarsharUddin/CSE327-Group-2-AMIC-/blob/main/Database%20Schema/Database%20Schema.jpeg)
