@@ -1,6 +1,6 @@
 # Meeting Minutes 3
 
-### Discord Attendees:
+### Messenger Attendees:
 	Anushka Nuzhat (AN)
   	Khandakar Mubarshar Uddin (KU)
 	Tanvir Raiyan (TR)
