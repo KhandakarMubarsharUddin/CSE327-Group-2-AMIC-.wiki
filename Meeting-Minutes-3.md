@@ -6,8 +6,8 @@
 	Tanvir Raiyan (TR)
  	Md. Rezanur Rahman (R) 
 ```
-Start Time: 11.00pm
-End Time: 11.45pm
+Start Time: 10:00 pm
+End Time: 11:00 pm
 ```
 
 ### Decisions
