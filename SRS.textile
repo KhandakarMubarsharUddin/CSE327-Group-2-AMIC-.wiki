@@ -547,8 +547,19 @@
                                 <li>User can see their last donation time.</li>
                                 <li>If someone is unavailable, users can see that too</li>
                             </ul>
+                             
+                              <b>5. As a</b> user, <br>
+                            <b>I want to</b>  see available plasma doner list <br>
+                            <b>So that, </b> I can manage plasma in emergency situations. <br>
+                            <b> Confirmation / Acceptance: </b> <br>
+                            <ul>
+                                <li>User can see the plasma doner list.</li>
+                                <li>User can also view their blood group to get plasma</li>
+                                <li>User can see their last donation time.</li>
+                                <li>If someone is unavailable, users can see that too</li>
+                            </ul>
                             
-                            <b>5. As a</b> patient <br>
+                            <b>6. As a</b> patient <br>
                             <b>I want to</b>  see the patient community. <br>
                             <b>So that, </b>I can get an idea about my disease from ex patients. <br>
                             <b> Confirmation / Acceptance: </b> <br>
@@ -559,7 +570,7 @@
 
                             </ul>
 
-                            <b>6. As a</b> patient <br>
+                            <b>7. As a</b> patient <br>
                             <b>I want to</b>  make an appointment. <br>
                           
                             <b>So that, </b> I can get a specific idea of when I can visit the hospital. <br>
@@ -573,7 +584,7 @@
                                 <li>User (Patient) will be informed soon if the doctor cancels the checkup for reason.</li>
 
                             </ul>
-                            <b>7. As a</b> patient <br>
+                            <b>8. As a</b> patient <br>
                             I can take an E-prescription <br>
                             <b>So that, </b>I can get medicine in an emergency case <br>
 
@@ -585,7 +596,7 @@
                                 <li>User can attach his/her necessary documents</li>
                                 <li>The user can see the doctor’s prescribed medication.</li>
                             </ul>
-                            <b>8. As a</b> user (patient) <br>
+                            <b>9. As a</b> user (patient) <br>
                             <b>I need</b> to update my health record regularly <br>
                             <b>So that, </b>I can access and get any of my previous reports anytime <br>
                             <b> Confirmation / Acceptance: </b>  <br>
@@ -602,7 +613,7 @@
                                     on the upload option.</li>
 
                             </ul>
-                            <b>9. As a</b> user (doctor) <br>
+                            <b>10. As a</b> user (doctor) <br>
                             <b>I need to</b> check previous health records of a patient. <br>
                             <b>So that, </b> I can give proper medication E-prescription. <br>
                             <b> Confirmation / Acceptance: </b>  <br>
@@ -616,7 +627,7 @@
                                 </li>
                                 <li>User (doctor) can update patient’s medications with the latest reconciled list.</li>
                             </ul>
-                            <b>10. As a</b> user (Health Advisor) <br>
+                            <b>11. As a</b> user (Health Advisor) <br>
                             <b>I need to</b> give tips and tricks to the patients. <br>
                             <b>So that, </b> I can provide support and guidance to patients. <br>
                             <ul>
@@ -629,7 +640,7 @@
                                 </li>
 
                             </ul>
-                            <b>11. As a</b>user (doctor) <br>
+                            <b>12. As a</b>user (doctor) <br>
                             <b>I need to</b> write blogs. <br>
                             <b>So that, </b> I can give updates on my new medical findings. <br>
                             <b> Confirmation / Acceptance: </b>  <br>
@@ -645,26 +656,8 @@
 
                             </ul>
 
-                            <b>12. As a</b> doctor, <br>
-                            <b>I want to</b>   see hospital list. <br>
-                            <b>So that, </b> I can see the information about the hospitals and then I can get an idea about the <br>
-                            hospitals how many hospitals have contracts. <br>
-                           <b> Confirmation / Acceptance: </b> <br>
-                            <ul>
-                                <li>If there is an agreement with a new hospital, the admin has to add it to the hospital
-                                    list.</li>
-                                <li>User can see when a new hospital is added to the hospital list and a message will be
-                                    sent to him.</li>
-                                <li>Not only doctors but also nurses can see the list of hospitals.</li>
-                                <li>User will be notified via message if the contract with any hospital expires.
-                                </li>
-                                <li>Users can see all the information of the hospitals from here.</li>
-
-                            </ul>
                             
-
-
-
+                            
 
                     </p>
 					</div><br><br>
