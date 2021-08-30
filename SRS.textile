@@ -237,8 +237,10 @@
                         determine where their effort should be focused in order to enhance or extend its
                         capabilities (design and code the application – it creates the framework for future
                         development). They may enhance this project by updating it.<br>
+
                         <b>End-users:</b> This application's end-users who want to learn more about what this project
                         can does. This is the user handbook for them to properly operate this application.<br>
+
                        <b> Marketing Department:</b> The marketing department can utilize this SRS to get a sense
                         about what they are going to advertise, as well as what the project's features are and how
                         they will help clients or users. 
@@ -403,6 +405,7 @@
                         agree, they will be able to read details about his or her doctor, such as his or she name &
                         meeting time, as well as the staff's qualifications. Patients can also connect with their
                         owners if they want to talk about an issue. <br>
+
                         <b>Nurses:</b> This section was prepared with the requirements of nurses in mind. Nurses can
                         communicate with doctors via video call (for example, the GOOGLE MEET application)
                         and learn about patients from doctors in the same way that nurses guide patients. 
