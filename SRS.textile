@@ -372,7 +372,7 @@
                         <ul>
                             <li>Doctors</li>
                             <li>Patients</li>
-                            <li>Nurses</li>
+                            
 
                         </ul>
                         <b>Doctors:</b> Doctors can record their information in the database system, including such
@@ -382,9 +382,6 @@
                         also data such as name, ID number, location, modern clinical status, and age. Doctors
                         can see a record of the patient's health condition by accessing these records using
                         admin. <br>
-                        <b>Nurses: </b>Nurses can enter information such as their name, degree, working hours, past
-                        history, and other details into the database system, and the administrator will handle the
-                        rest.
                         
 
                     </p>
